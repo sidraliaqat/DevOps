@@ -1,0 +1,12 @@
+services:
+  ubuntu:
+    image: ubuntu:latest
+    container_name: ubuntu_container
+    tty: true
+    command: ["sleep", "infinity"]
+
+  nginx:
+    image: nginx:latest
+    container_name: nginx_container
+    ports:
+      - "9000:80"
