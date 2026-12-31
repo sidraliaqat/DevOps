@@ -6,7 +6,7 @@
 | **Registration No.** | 2023-BCS-083 |
 | **GitHub** | [sidraliaqat](https://github.com/sidraliaqat) |
 
-📄 Full report: [Lab14_Solution.pdf](Lab14_Solution.pdf) · 📘 Original lab manual: [LAB_INSTRUCTIONS.md](LAB_INSTRUCTIONS.md)
+📄 Full report: [Lab14_Solution.pdf](Lab14_Solution.pdf)
 
 ## 🎯 What this lab does
 
